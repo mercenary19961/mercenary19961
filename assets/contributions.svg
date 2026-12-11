@@ -675,5 +675,6 @@
 <rect class="c" style="animation-delay:4.420s" x="744" y="94" width="11" height="11" rx="2" fill="#4a1420"/>
 <rect x="744" y="108" width="11" height="11" rx="2" fill="#1a1a1d"/>
 <rect class="c" style="animation-delay:4.420s" x="744" y="108" width="11" height="11" rx="2" fill="#4a1420"/>
+<rect x="744" y="122" width="11" height="11" rx="2" fill="#1a1a1d"/>
 <text x="744" y="168" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" fill="#8a8a8f">Dec</text>
 </svg>
